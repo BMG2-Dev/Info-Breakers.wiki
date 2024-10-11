@@ -4,6 +4,8 @@ Disasters (1959-2024)- https://www.fema.gov/openfema-data-page/disaster-declarat
 
 
 
-https://data-usfs.hub.arcgis.com/api/download/v1/items/1f4a85fa0cc749fcabc35672f94cf410/csv?layers=29
+National Interagency Fire Occurrence Sixth Edition 1992-2020 (Feature Layer) - https://catalog.data.gov/dataset/national-interagency-fire-occurrence-sixth-edition-1992-2020-feature-layer -> (CSV) https://data-usfs.hub.arcgis.com/api/download/v1/items/1f4a85fa0cc749fcabc35672f94cf410/csv?layers=29
 
-(Tempature) - NCEI NOAA
+https://catalog.data.gov/dataset/combined-wildfire-datasets-for-the-united-states-and-certain-territories-1800s-present
+
+(Temperature & damage) - NCEI NOAA
