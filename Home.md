@@ -1,6 +1,8 @@
 Welcome to the Test wiki!
 
-(Disasters) OpenFEMA Dataset: Disaster Declarations Summaries - v2 (1959-2024) - https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2 -> https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.csv
+(Disasters) OpenFEMA Dataset: Disaster Declarations Summaries - v2 (1959-2024) - https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2 -> (CSV) https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.csv
+
+https://catalog.data.gov/dataset/national-usfs-fire-occurrence-point-feature-layer-d3233 - https://catalog.data.gov/dataset/national-usfs-fire-occurrence-point-feature-layer-d3233 -> (CSV) https://data-usfs.hub.arcgis.com/api/download/v1/items/6059c1a4dca749d393e33ee5f8a0cbaf/csv?layers=9
 
 Wildfire Suppression Difficulty Index 97th Percentile 2024 (Image Service) - 
 
