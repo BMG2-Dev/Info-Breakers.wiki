@@ -45,6 +45,6 @@ https://catalog.data.gov/dataset/national-usfs-fire-occurrence-point-feature-lay
 • (Wildfires) National Interagency Fire Occurrence Sixth Edition 1992-2020 (Feature Layer) - 
 https://catalog.data.gov/dataset/national-interagency-fire-occurrence-sixth-edition-
 1992 2020-feature-layer → (CSV) 
-https://datausfs.hub.arcgis.com/api/download/v1/items/1f4a85fa0cc749fcabc35672f94cf410/csv? layers=29
+https://datausfs.hub.arcgis.com/api/download/v1/items/1f4a85fa0cc749fcabc35672f94cf410/csv? layers=29  
 • (Wildfires) Combined wildfire datasets for the United States and certain territories, 1800s-Present - https://catalog.data.gov/dataset/combined-wildfire-datasetsfor-the-united-states-and-certain-territories-1800s-present → 
 (XML) https://data.usgs.gov/datacatalog/metadata/USGS.61707c2ad34ea36449a6b066.xml 
