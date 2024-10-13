@@ -1,8 +1,8 @@
 # Wildfire Risk Forecasting - Project Proposal 
 ## Team info 
-Team Name: Info-Breakers 
-Team Members: Braeden Gutierrez, Antonio Rodriguez, Josue Lozano 
-Team Contact Info: bgutierrez14@angelo.edu, arodriguez265@angelo.edu, jlozano18@angelo.edu 
+**Team Name:** Info-Breakers 
+**Team Members:** Braeden Gutierrez, Antonio Rodriguez, Josue Lozano 
+**Team Contact Info:** bgutierrez14@angelo.edu, arodriguez265@angelo.edu, jlozano18@angelo.edu 
 
 ## Project Description 
 In recent years, wildfires in the United States have increased in both severity and frequency, posing 
