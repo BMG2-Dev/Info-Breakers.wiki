@@ -12,7 +12,7 @@ data and identifying trends, we aim to inform and equip users with the knowledge
 and mitigate wildfire risks in their regions. 
 
 ## Datasets 
-Our Datasets cover Wildfires within the United States from data.gov.  
+Our Datasets cover Wildfires within the United States from **data.gov**.  
 • "National USFS Fire Occurrence Point," by the Department of Agriculture represents ignition 
 points, or points of origin, from which individual wildfires started.  
 • "National Interagency Fire Occurrence Sixth Edition 1992-2020," by the Department of 
