@@ -31,10 +31,10 @@ which regions are more susceptible to wildfires during specific times of the yea
 forecast potential risks.  
 
 ### To-Do List: 
-*Convert CSV files into a shareable Google Drive Python Environment.  
-*Organize and preprocess the data, focusing on key variables such as dates, wildfire types, size, 
+* Convert CSV files into a shareable Google Drive Python Environment.  
+* Organize and preprocess the data, focusing on key variables such as dates, wildfire types, size, 
 and locations.  
-*Develop visual representations of the data (e.g., charts, maps) to illustrate trends and insights 
+* Develop visual representations of the data (e.g., charts, maps) to illustrate trends and insights 
 clearly and effectively. 
 
 ## References 
